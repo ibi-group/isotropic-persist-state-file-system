@@ -1,0 +1,48 @@
+{
+    "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
+    "bugs": "https://github.com/ibi-group/isotropic-persist-state-file-system/issues",
+    "dependencies": {
+        "fs-extra": "~11.4.1",
+        "isotropic-make": "~0.14.1",
+        "isotropic-persist-state": "~0.0.0"
+    },
+    "description": "Saves isotropic-state properties in a JSON file",
+    "devDependencies": {
+        "isotropic-dev-dependencies": "~0.5.0",
+        "isotropic-state": "~0.3.0"
+    },
+    "engines": {
+        "node": "^26.15.1",
+        "npm": "^11.21.3"
+    },
+    "files": [
+        "lib"
+    ],
+    "homepage": "https://github.com/ibi-group/isotropic-persist-state-file-system",
+    "keywords": [
+        "configuration",
+        "file",
+        "file-system",
+        "isotropic",
+        "json",
+        "persist",
+        "state"
+    ],
+    "license": "BSD-3-Clause",
+    "main": "lib/persist-state-file-system.js",
+    "name": "isotropic-persist-state-file-system",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ibi-group/isotropic-persist-state-file-system.git"
+    },
+    "scripts": {
+        "lint": "eslint eslint.config.js lib package.json test",
+        "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
+        "prepare": "node ./node_modules/isotropic-dev-dependencies/lib/install-git-hooks.js",
+        "prepublishOnly": "npm test",
+        "pretest": "npm run lint",
+        "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
+    },
+    "type": "module",
+    "version": "0.0.0"
+}
